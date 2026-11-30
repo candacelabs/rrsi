@@ -1,0 +1,34 @@
+# The ratchet-sets model makes rule enablement explicitly opt-in: every rule
+# this repo enforces must be reachable from `enabled_ratchets`, either as a
+# bare `rule-id` or via a `$set-name` reference. `$common-starter` covers
+# the language-agnostic baseline (no-todo-comments, no-fixme-comments); the
+# Rust-specific rules below are listed individually until per-language
+# starter sets (`$rust-starter`) land in a follow-up MR. `disabled_ratchets`
+# stays empty here — we have nothing to subtract from the union today.
+enabled_ratchets = [
+    "$common-starter",
+    "no-unwrap",
+    "no-panic",
+    "no-expect",
+    "rust-no-todo-comments",
+    "rust-no-fixme-comments",
+]
+
+[ratchets]
+version = "2"
+
+# Languages to enable (uncomment as needed)
+languages = ["rust"]
+
+# File patterns to include (defaults to all)
+# include = ["src/**", "tests/**"]
+
+# File patterns to exclude
+exclude = ["**/tests/**"]
+
+# Per-rule severity / region settings live under [rules]. Enable / disable
+# moved to enabled_ratchets / disabled_ratchets (ratchet-sets plan, Phase 1).
+[rules]
+
+[output]
+format = "human"

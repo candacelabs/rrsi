@@ -1,0 +1,5 @@
+# Invalid: malformed glob pattern in include
+[ratchets]
+version = "2"
+languages = ["rust"]
+include = ["[invalid-bracket"]

@@ -1,0 +1,4 @@
+# Invalid: unsupported language name
+[ratchets]
+version = "2"
+languages = ["rust", "cobol"]

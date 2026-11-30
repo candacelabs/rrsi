@@ -1,0 +1,3 @@
+# Invalid: missing version field
+[ratchets]
+languages = ["rust"]

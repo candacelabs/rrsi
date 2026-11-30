@@ -1,0 +1,7 @@
+# Invalid: malformed glob pattern in rule regions
+[ratchets]
+version = "2"
+languages = ["rust"]
+
+[rules]
+no-unwrap = { regions = ["[invalid-bracket"] }
