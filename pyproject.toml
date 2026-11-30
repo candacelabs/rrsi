@@ -20,7 +20,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = [
-    # the search roles (proposer, analyst, critic) call Claude on Vertex AI
+    # Support for explicitly selected Anthropic and Vertex search backends.
     "anthropic[vertex]>=0.40",
 ]
 

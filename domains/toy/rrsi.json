@@ -20,9 +20,6 @@
  "n_fail_traces": 8,
  "n_success_traces": 3,
  "eval_parallel": 2,
- "proposer_model": "claude-sonnet-5-5",
- "analyst_model": "claude-sonnet-5-5",
- "critic_model": "claude-sonnet-5-5",
  "smoke_n": 2,
  "max_crash_rate_rise": 0.05
 }

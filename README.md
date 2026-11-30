@@ -74,7 +74,7 @@
 >
 > | Piece | What it does | Where |
 > |---|---|---|
-> | LLM backends | Run the search roles without Vertex: Anthropic API, any OpenAI-compatible server (vLLM), or a logged-in **Copilot** / **Codex** CLI | [`rrsi/llm.py`](rrsi/llm.py), [`rrsi/cli_llm.py`](rrsi/cli_llm.py) |
+> | LLM backends | Proposer, analyst, and critic default to GPT-6.2 Sol through the logged-in Codex CLI. `RRSI_LLM_BACKEND` can select an alternate transport. | [`rrsi/llm.py`](rrsi/llm.py), [`rrsi/cli_llm.py`](rrsi/cli_llm.py) |
 > | `toy` domain | 30 small Python tasks with hidden tests, a deliberately weak harness, a network-less container sandbox — the cheapest full RRSI loop | [`domains/toy/`](domains/toy/README.md) |
 > | `rrsi-mine` | Rust: mine commits → validate FAIL_TO_PASS in sealed `golang` containers → fairness stages → `exam.jsonl`; pyo3 bindings (`import rrsi_mine`) for the Python side | [`tools/rrsi-mine/`](tools/rrsi-mine) |
 > | `rrsi-report` | Rust: one self-contained HTML report — plain-language "start here", funnel, why tasks were dropped, timeline, practice-set vs final-exam split with health checks and interpretation, task browser with example cards (the reference fix stays a collapsed spoiler) | [`tools/rrsi-mine/src/bin/rrsi-report.rs`](tools/rrsi-mine/src/bin/rrsi-report.rs) |

@@ -24,7 +24,7 @@ subprocess and is for tests only.
 
 | Role | Variable |
 |---|---|
-| Proposer, analyst, critic | `RRSI_LLM_BACKEND` = `anthropic` or `openai` (see `rrsi/llm.py`) |
+| Proposer, analyst, critic | Default `codex` with GPT-6.2 Sol. `RRSI_LLM_BACKEND` can also select `anthropic` or `openai`. |
 | Frozen policy | `RRSI_POLICY_BACKEND` = `openai` or `anthropic`, `RRSI_POLICY_MODEL` |
 
 Local, one OpenAI-compatible server for every role (for example vLLM):
@@ -41,6 +41,7 @@ Anthropic API (Sonnet searches, Haiku is the policy):
 ```bash
 export ANTHROPIC_API_KEY=...
 export RRSI_LLM_BACKEND=anthropic RRSI_POLICY_BACKEND=anthropic
+export RRSI_SEARCH_MODEL_OVERRIDE=claude-sonnet-5-5
 export RRSI_POLICY_MODEL=claude-haiku-4-5-20251001
 ```
 
