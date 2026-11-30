@@ -53,6 +53,9 @@ from dataclasses import asdict, dataclass, field, fields
 from pathlib import Path
 
 
+DEFAULT_SEARCH_MODEL = "gpt-6.2-sol"
+
+
 @dataclass
 class RRSIConfig:
     # ---- horizon and estimator -------------------------------------------
@@ -79,9 +82,9 @@ class RRSIConfig:
     n_fail_traces: int = 22
     n_success_traces: int = 6
     eval_parallel: int = 1          # candidates evaluated concurrently
-    proposer_model: str = "claude-opus-4-8"
-    analyst_model: str = "claude-opus-4-8"
-    critic_model: str = "claude-opus-4-8"
+    proposer_model: str = DEFAULT_SEARCH_MODEL
+    analyst_model: str = DEFAULT_SEARCH_MODEL
+    critic_model: str = DEFAULT_SEARCH_MODEL
     notes: dict = field(default_factory=dict)
 
     @classmethod

@@ -30,14 +30,18 @@
     python3 -m pytest -q tests/        or        python3 tests/test_core.py
 """
 
+import importlib
 import json
 import math
+import os
 import sys
 import tempfile
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from rrsi import llm                                       # noqa: E402
 from rrsi.calibrate import calibrate                       # noqa: E402
 from rrsi.components import normalize, novelty              # noqa: E402
 from rrsi.config import RRSIConfig                         # noqa: E402
@@ -177,6 +181,24 @@ def test_config_roundtrip():
         assert cfg.T == 7 and cfg.k == 5 and cfg.beta1 == 12.5 and cfg.notes["custom"] == "x"
         ev = EvalResult.from_json(aggregate("j", 1, {"a": TaskResult(rewards=[1.0])}).to_json())
         assert ev.S == 1.0
+
+
+def test_search_roles_default_to_sol_in_codex():
+    roles = RRSIConfig()
+    try:
+        with patch.dict(os.environ, clear=True):
+            importlib.reload(llm)
+            with patch.object(llm.cli_llm, "complete", return_value="OK") as complete:
+                for model in (roles.proposer_model, roles.analyst_model, roles.critic_model):
+                    assert llm.generate("test", model=model) == "OK"
+                    complete.assert_called_with("codex", "gpt-6.2-sol", "", "test")
+                assert llm.generate("default") == "OK"
+                complete.assert_called_with("codex", "gpt-6.2-sol", "", "default")
+                with patch.dict(os.environ, {"RRSI_CLI_MODEL": "explicit-model"}):
+                    assert llm.generate("override", model=roles.critic_model) == "OK"
+                    complete.assert_called_with("codex", "explicit-model", "", "override")
+    finally:
+        importlib.reload(llm)
 
 
 if __name__ == "__main__":
