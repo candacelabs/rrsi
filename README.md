@@ -1,5 +1,7 @@
 # RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
 
+[RRSI workspace components](components/README.md) lists the Gear, Lean Agentic, and Ratchets directories and their initial source revisions.
+
 > ## Candace Labs fork — prototype status
 >
 > **Before:** to learn whether a change to an AI coding agent actually helps
