@@ -1,0 +1,3 @@
+# Invalid: missing languages field
+[ratchets]
+version = "2"

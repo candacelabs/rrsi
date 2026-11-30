@@ -1,0 +1,7 @@
+# Valid: Always colorize output
+[ratchets]
+version = "2"
+languages = ["rust"]
+
+[output]
+color = "always"

@@ -1,0 +1,4 @@
+# Minimal valid ratchet configuration
+[ratchets]
+version = "2"
+languages = ["rust"]

@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "product": "Gear",
+  "version": "0.2.4",
+  "updated": "2026-11-18",
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "id": "en",
+      "label": "English",
+      "prefix": ""
+    },
+    {
+      "id": "zh-CN",
+      "label": "简体中文",
+      "prefix": "zh"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "",
+      "file": "index.md",
+      "translations": {
+        "en": {
+          "title": "Gear user guide",
+          "description": "Use Gear through the Python SDK or Refine Skill. Choose a complete algorithm, customize capability modules, define task rewards and inspect durable execution and recovery."
+        },
+        "zh-CN": {
+          "title": "Gear 用户指南",
+          "description": "通过 Python SDK 或 Refine Skill 使用 Gear：选择完整算法、定制能力模块、定义任务奖励，并检查持久执行与恢复。"
+        }
+      }
+    },
+    {
+      "slug": "quickstart",
+      "file": "quickstart.md",
+      "translations": {
+        "en": {
+          "title": "Quick start",
+          "description": "Install matching Gear CLI and Python SDK builds, prepare a Target and benchmark, configure execution profiles and budgets, then plan and run an algorithm."
+        },
+        "zh-CN": {
+          "title": "快速开始",
+          "description": "安装同版本 Gear CLI 与 Python SDK，准备 Target 和 benchmark，配置执行 profile 与预算，再预览和运行算法。"
+        }
+      }
+    },
+    {
+      "slug": "algorithms",
+      "file": "algorithms.md",
+      "translations": {
+        "en": {
+          "title": "Choose and run an algorithm",
+          "description": "Run GEPA, RandomSearch, OPRO, ACE, RRSI, DarwinX or Harness2 through the Python SDK. Compare feedback requirements, replaceable components and the scope of real-model validation."
+        },
+        "zh-CN": {
+          "title": "选择和运行算法",
+          "description": "通过 Python SDK 调用 GEPA、RandomSearch、OPRO、ACE、RRSI、DarwinX 或 Harness2，了解反馈要求、可替换组件与真实模型验证范围。"
+        }
+      }
+    },
+    {
+      "slug": "examples/marketing-harness",
+      "file": "example-harness.md",
+      "translations": {
+        "en": {
+          "title": "Example 1: evolve a harness for Marketing",
+          "description": "Use Gear to improve an agent's Harness from real failure evidence. Five rounds raised Luna medium's strict pass rate from 27% to 36% on the public Marketing research set; the retained Harness later scored 50% with Luna max."
+        },
+        "zh-CN": {
+          "title": "案例一：优化 Marketing Harness",
+          "description": "使用 Gear 根据真实失败证据改进 Agent Harness。五轮迭代中，Luna medium 在 Marketing 公开研究集上的严格通过率从 27% 提升到 36%；最终保留 Harness 后续以 Luna max 评测达到 50%。"
+        }
+      }
+    },
+    {
+      "slug": "examples/evolution-search",
+      "file": "example-algorithm.md",
+      "translations": {
+        "en": {
+          "title": "Customize an algorithm in Python",
+          "description": "Customize an algorithm by changing parameters, replacing components or composing operators. Use reusable parents, sampling, proposal, ranking, stopping and workflow capabilities from gear.search."
+        },
+        "zh-CN": {
+          "title": "用 Python 修改算法",
+          "description": "从修改参数、替换组件到组合算子，逐步定制算法；复用 gear.search 中的父代、采样、提案、排名、停止和编排能力。"
+        }
+      }
+    },
+    {
+      "slug": "meta-agents",
+      "file": "meta-agents.md",
+      "translations": {
+        "en": {
+          "title": "Skill and Meta integration",
+          "description": "Distinguish the operator assistant, Python algorithm, Meta and Target. Codex Meta execution uses Hitch for isolation, model requests, budget enforcement and durable receipts."
+        },
+        "zh-CN": {
+          "title": "Skill 与 Meta 接入",
+          "description": "区分操作员助手、Python 算法、Meta 与 Target；Codex Meta 通过 Hitch 执行隔离、模型调用、预算限制和持久回执。"
+        }
+      }
+    },
+    {
+      "slug": "target-harness",
+      "file": "target-harness.md",
+      "translations": {
+        "en": {
+          "title": "Prepare a Target harness",
+          "description": "`gear init --target dsh` or `gear init --target pi` creates a native editable carrier. `target.path` points to its resource directory. Select the Target and the candidate-generating Meta profile independently."
+        },
+        "zh-CN": {
+          "title": "准备 Target Harness",
+          "description": "`gear init --target dsh` 或 `gear init --target pi` 生成原生可编辑载体；项目中的 `target.path` 指向其资源目录。Target 与执行候选生成的 Meta profile 分别选择。"
+        }
+      }
+    },
+    {
+      "slug": "datasets",
+      "file": "datasets.md",
+      "translations": {
+        "en": {
+          "title": "Tasks and scoring",
+          "description": "Define task rewards in the benchmark and scorer, then configure aggregation and candidate comparison separately. Import tasks, check scoring contracts and probe execution."
+        },
+        "zh-CN": {
+          "title": "任务与评分",
+          "description": "在 benchmark 和评分器中定义任务奖励，单独配置聚合与候选比较；导入任务、检查评分合同并试跑。"
+        }
+      }
+    },
+    {
+      "slug": "evolutions",
+      "file": "evolutions.md",
+      "translations": {
+        "en": {
+          "title": "Runs and recovery",
+          "description": "Resume interrupted work, retry an eligible settled read-only Meta failure and explicitly amend cumulative Meta limits while preserving completed outputs, learning and usage."
+        },
+        "zh-CN": {
+          "title": "运行与恢复",
+          "description": "恢复中断工作，重试符合条件的已结算只读 Meta 失败，并显式调整累计 Meta 额度，保留已有输出、学习结果和消耗。"
+        }
+      }
+    },
+    {
+      "slug": "results",
+      "file": "results.md",
+      "translations": {
+        "en": {
+          "title": "Read a report",
+          "description": "Inspect candidate selection, learning-library outputs, task-stream progress, evaluation evidence and cumulative usage. Distinguish completed execution from a successful algorithm outcome."
+        },
+        "zh-CN": {
+          "title": "阅读报告",
+          "description": "查看候选选择、学习库产物、任务流进度、评测证据与累计用量，区分运行结束和算法成功。"
+        }
+      }
+    },
+    {
+      "slug": "configuration",
+      "file": "configuration.md",
+      "translations": {
+        "en": {
+          "title": "Configuration reference",
+          "description": "`gear init` creates project files. Named profiles contain execution settings; credentials stay in the provider's supported authentication location. Example `gear.yaml`:"
+        },
+        "zh-CN": {
+          "title": "配置参考",
+          "description": "`gear init` 生成项目文件；执行配置在命名 profile 中，凭据保留在 provider 支持的认证位置。 项目 `gear.yaml` 示例："
+        }
+      }
+    },
+    {
+      "slug": "troubleshooting",
+      "file": "troubleshooting.md",
+      "translations": {
+        "en": {
+          "title": "Troubleshooting",
+          "description": "Save the run ID and call `gear report RUN_ID --json` first. Do not edit journals, delete ownership locks or replace sealed files to bypass recovery checks."
+        },
+        "zh-CN": {
+          "title": "问题排查",
+          "description": "先保存 run ID 并执行 `gear report RUN_ID --json`。不要通过改 journal、删除锁或替换封存文件绕过恢复校验。"
+        }
+      }
+    },
+    {
+      "slug": "training",
+      "file": "training.md",
+      "translations": {
+        "en": {
+          "title": "Model training · experimental",
+          "description": "Gear also coordinates Slime GRPO model updates while freezing the Harness and datasets. This is a separate experiment lifecycle from Harness evolution."
+        },
+        "zh-CN": {
+          "title": "模型训练 · 实验性",
+          "description": "Gear 也可在固定 Harness 和数据集的条件下协调 Slime GRPO 模型更新。它使用独立于 Harness 进化的实验生命周期。"
+        }
+      }
+    }
+  ],
+  "assets": [
+    "assets/algorithm-validation.json",
+    "assets/coding-results.json",
+    "assets/evolution-search-example.zip",
+    "assets/marketing-evolution-overview.png",
+    "assets/marketing-evolution-overview.svg",
+    "assets/marketing-harness-evolution.png",
+    "assets/marketing-harness-evolution.svg",
+    "assets/marketing-harness-example.zip",
+    "assets/marketing-results.json",
+    "assets/marketing-staged-search.png",
+    "assets/marketing-staged-search.svg",
+    "assets/source-docs-algorithm-operators-zh-cn-md.txt",
+    "assets/source-docs-codex-meta-runner-zh-cn-md.txt",
+    "assets/source-docs-dsh-meta-context-offloading-spec-zh-cn-md.txt",
+    "assets/source-docs-harness-agnostic-refine-skill-md.txt",
+    "assets/source-docs-plugin-installation-and-usage-md.txt",
+    "assets/source-docs-refactor-acceptance-zh-cn-md.txt",
+    "assets/source-docs-refactor-progress-zh-cn-md.txt",
+    "assets/source-docs-search-algorithm-authoring-zh-cn-md.txt",
+    "assets/source-docs-shared-task-runtime-zh-cn-md.txt",
+    "assets/source-docs-testing-hitch-artifact-pins-zh-cn-md.txt",
+    "assets/source-docs-testing-hitch-environment-files-zh-cn-md.txt",
+    "assets/source-docs-testing-target-headless-zh-cn-md.txt",
+    "assets/source-docs-training-certifications-2026-09-10-rtx5090-single-gpu-readme-zh-cn-md.txt",
+    "assets/source-docs-training-controller-v2-zh-cn-md.txt",
+    "assets/source-docs-training-package-layout-zh-cn-md.txt",
+    "assets/source-docs-training-readme-zh-cn-md.txt",
+    "assets/source-docs-training-standalone-inference-md.txt",
+    "assets/source-docs-training-standalone-inference-zh-cn-md.txt",
+    "assets/source-examples-automationbench-marketing-last-meta-change-patch.txt",
+    "assets/source-examples-automationbench-marketing-meta-input-txt.txt",
+    "assets/source-examples-automationbench-marketing-readme-md.txt",
+    "assets/source-examples-dsh-codex-luna-profile-patch-yml.txt",
+    "assets/source-examples-dsh-codex-luna-readme-md.txt",
+    "assets/source-examples-evolution-search-algorithm-settings-json.json",
+    "assets/source-examples-evolution-search-codex-astra-max-evaluation-json.json",
+    "assets/source-examples-evolution-search-last-meta-change-patch.txt",
+    "assets/source-examples-evolution-search-max-evaluation-json.json",
+    "assets/source-examples-evolution-search-meta-input-txt.txt",
+    "assets/source-examples-evolution-search-readme-md.txt",
+    "assets/source-examples-evolution-search-selection-mjs.txt",
+    "assets/source-skills-refine-references-dsh-target-harness-md.txt",
+    "assets/source-skills-refine-references-protocol-md.txt",
+    "assets/source-src-config-ts.txt",
+    "assets/source-src-evolution-components-ts.txt",
+    "assets/source-src-skill-control-plane-ts.txt",
+    "assets/staged-search-flow.png",
+    "assets/staged-search-flow.svg",
+    "assets/staged-search-source.zip",
+    "assets/support-results.json"
+  ],
+  "sourceAssets": {
+    "docs/algorithm-operators.zh-CN.md": "assets/source-docs-algorithm-operators-zh-cn-md.txt",
+    "docs/codex-meta-runner.zh-CN.md": "assets/source-docs-codex-meta-runner-zh-cn-md.txt",
+    "docs/dsh-meta-context-offloading-spec.zh-CN.md": "assets/source-docs-dsh-meta-context-offloading-spec-zh-cn-md.txt",
+    "docs/harness-agnostic-refine-skill.md": "assets/source-docs-harness-agnostic-refine-skill-md.txt",
+    "docs/plugin-installation-and-usage.md": "assets/source-docs-plugin-installation-and-usage-md.txt",
+    "docs/refactor-acceptance.zh-CN.md": "assets/source-docs-refactor-acceptance-zh-cn-md.txt",
+    "docs/refactor-progress.zh-CN.md": "assets/source-docs-refactor-progress-zh-cn-md.txt",
+    "docs/search-algorithm-authoring.zh-CN.md": "assets/source-docs-search-algorithm-authoring-zh-cn-md.txt",
+    "docs/shared-task-runtime.zh-CN.md": "assets/source-docs-shared-task-runtime-zh-cn-md.txt",
+    "docs/testing/hitch-artifact-pins.zh-CN.md": "assets/source-docs-testing-hitch-artifact-pins-zh-cn-md.txt",
+    "docs/testing/hitch-environment-files.zh-CN.md": "assets/source-docs-testing-hitch-environment-files-zh-cn-md.txt",
+    "docs/testing/target-headless.zh-CN.md": "assets/source-docs-testing-target-headless-zh-cn-md.txt",
+    "docs/training/README.zh-CN.md": "assets/source-docs-training-readme-zh-cn-md.txt",
+    "docs/training/certifications/2026-09-10-rtx5090-single-gpu/README.zh-CN.md": "assets/source-docs-training-certifications-2026-09-10-rtx5090-single-gpu-readme-zh-cn-md.txt",
+    "docs/training/controller-v2.zh-CN.md": "assets/source-docs-training-controller-v2-zh-cn-md.txt",
+    "docs/training/package-layout.zh-CN.md": "assets/source-docs-training-package-layout-zh-cn-md.txt",
+    "docs/training/standalone-inference.md": "assets/source-docs-training-standalone-inference-md.txt",
+    "docs/training/standalone-inference.zh-CN.md": "assets/source-docs-training-standalone-inference-zh-cn-md.txt",
+    "examples/automationbench-marketing/README.md": "assets/source-examples-automationbench-marketing-readme-md.txt",
+    "examples/automationbench-marketing/last-meta-change.patch": "assets/source-examples-automationbench-marketing-last-meta-change-patch.txt",
+    "examples/automationbench-marketing/meta-input.txt": "assets/source-examples-automationbench-marketing-meta-input-txt.txt",
+    "examples/dsh-codex-luna/README.md": "assets/source-examples-dsh-codex-luna-readme-md.txt",
+    "examples/dsh-codex-luna/profile.patch.yml": "assets/source-examples-dsh-codex-luna-profile-patch-yml.txt",
+    "examples/evolution-search/README.md": "assets/source-examples-evolution-search-readme-md.txt",
+    "examples/evolution-search/algorithm-settings.json": "assets/source-examples-evolution-search-algorithm-settings-json.json",
+    "examples/evolution-search/codex-astra-max-evaluation.json": "assets/source-examples-evolution-search-codex-astra-max-evaluation-json.json",
+    "examples/evolution-search/last-meta-change.patch": "assets/source-examples-evolution-search-last-meta-change-patch.txt",
+    "examples/evolution-search/max-evaluation.json": "assets/source-examples-evolution-search-max-evaluation-json.json",
+    "examples/evolution-search/meta-input.txt": "assets/source-examples-evolution-search-meta-input-txt.txt",
+    "examples/evolution-search/selection.mjs": "assets/source-examples-evolution-search-selection-mjs.txt",
+    "skills/refine/references/dsh-target-harness.md": "assets/source-skills-refine-references-dsh-target-harness-md.txt",
+    "skills/refine/references/protocol.md": "assets/source-skills-refine-references-protocol-md.txt"
+  }
+}
